@@ -1,3 +1,4 @@
+
 import './App.css'
 
 function App() {
@@ -194,31 +195,44 @@ function App() {
 
               <h3>Marvel Recruiting Power Rankings</h3>
 
-              
               <p>
-                The idea started after I went through a difficult software
-                engineering online assessment. Around the same time, it got me thinking about how I could represent
-                recruiting difficulty and progress using Marvel style power rankings.
+                The idea started after I went through a difficult TikTok software
+                engineering online assessment. It got me thinking about how I
+                could combine technology, real-world data, and Marvel-inspired
+                power rankings to better represent the difficulty of different
+                recruiting experiences.
+              </p>
+
+              <img
+                src="/images/tiktok-oa.png"
+                alt="TikTok recruiting experience that inspired this project"
+                style={{
+                  width: "100%",
+                  maxWidth: "650px",
+                  borderRadius: "12px",
+                  margin: "20px auto",
+                  display: "block"
+                }}
+              />
+
+              <p>
+                I am planning to develop an interactive application that allows
+                users to upload screenshots of their recruiting experiences and
+                receive a personalized recruiting power ranking. The application
+                will leverage image recognition, external company data, and a
+                custom ranking algorithm to evaluate different career
+                opportunities.
               </p>
 
               <p>
-                <p>
-              The application will take inputs such as company, role, recruiting stage,
-              assessment difficulty, and performance to generate a recruiting power score.
-              The score will then map the experience to a Marvel inspired ranking such as
-              Neighborhood, Street, X Men, Avengers, or Thanos. Higher tiers represent
-              increasingly difficult and selective recruiting experiences.
-              </p>
-              </p>
-
-              <p>
-                My goal is to turn recruiting experiences into something interactive,
-                visual, and easier to understand while building a larger React
-                application with more complex logic.
+                My goal is to combine data analytics, image processing, API
+                integration, and full-stack development to create a unique and
+                engaging way for individuals to visualize and better understand
+                their recruiting journey.
               </p>
 
               <p className="next-stack">
-                React • TypeScript • JavaScript • Data Logic
+                React • TypeScript • Python • FastAPI • PostgreSQL • REST APIs
               </p>
             </div>
           </div>
@@ -280,7 +294,5 @@ function App() {
 }
 
 export default App
-
-
 
 
