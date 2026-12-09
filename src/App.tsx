@@ -202,7 +202,7 @@ function App() {
                 understand different technical recruiting experiences.
               </p>
 
-              <figure style={{ margin: "20px auto", maxWidth: "420px" }}>
+              <figure style={{ margin: "20px auto", maxWidth: "500px" }}>
                 <img
                   src="/images/tiktok-oa.png"
                   alt="TikTok recruiting decision email that inspired this project"
