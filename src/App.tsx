@@ -185,50 +185,31 @@ function App() {
           <h2>Currently Building</h2>
 
           <p className="section-intro">
-            A project inspired by my own experience navigating technical recruiting,
-            online assessments, and a little bit of Marvel.
+            An upcoming project focused on using data and technology to make
+            the technical recruiting process easier to understand.
           </p>
 
           <div className="next-grid">
             <div className="next-card">
               <span className="next-status">Planned</span>
 
-              <h3>Marvel Recruiting Power Rankings</h3>
+              <h3>Marvel-Inspired Recruiting Analytics</h3>
 
               <p>
-                The idea started after I went through a difficult TikTok software
-                engineering online assessment. It got me thinking about how I
-                could combine technology, real-world data, and Marvel-inspired
-                power rankings to better represent the difficulty of different
-                recruiting experiences.
-              </p>
-
-              <img
-                src="/images/tiktok-oa.png"
-                alt="TikTok recruiting experience that inspired this project"
-                style={{
-                  width: "100%",
-                  maxWidth: "650px",
-                  borderRadius: "12px",
-                  margin: "20px auto",
-                  display: "block"
-                }}
-              />
-
-              <p>
-                I am planning to develop an interactive application that allows
-                users to upload screenshots of their recruiting experiences and
-                receive a personalized recruiting power ranking. The application
-                will leverage image recognition, external company data, and a
-                custom ranking algorithm to evaluate different career
-                opportunities.
+                I am planning to develop an interactive application that helps
+                students explore career opportunities and better understand
+                different stages of the recruiting process. The application
+                will use image recognition, publicly available company data,
+                and a custom analytical framework to organize recruiting
+                information and present meaningful insights.
               </p>
 
               <p>
-                My goal is to combine data analytics, image processing, API
-                integration, and full-stack development to create a unique and
-                engaging way for individuals to visualize and better understand
-                their recruiting journey.
+                The project will feature a Marvel-inspired visual experience
+                to make complex information more engaging and accessible.
+                My goal is to combine data analytics, image processing,
+                API integration, and full-stack development while building
+                a practical tool for career exploration and interview preparation.
               </p>
 
               <p className="next-stack">
