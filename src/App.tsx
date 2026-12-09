@@ -202,17 +202,27 @@ function App() {
                 understand different technical recruiting experiences.
               </p>
 
-              <img
-                src="/images/tiktok-oa.png"
-                alt="TikTok online assessment that inspired this project"
-                style={{
-                  width: "100%",
-                  maxWidth: "650px",
-                  borderRadius: "12px",
-                  margin: "20px auto",
-                  display: "block"
-                }}
-              />
+              <figure style={{ margin: "20px auto", maxWidth: "420px" }}>
+                <img
+                  src="/images/tiktok-oa.png"
+                  alt="TikTok recruiting decision email that inspired this project"
+                  style={{
+                    width: "100%",
+                    height: "auto",
+                    borderRadius: "12px",
+                    display: "block"
+                  }}
+                />
+                <figcaption style={{
+                  marginTop: "10px",
+                  textAlign: "center",
+                  fontSize: "0.875rem",
+                  fontStyle: "italic",
+                  opacity: 0.8
+                }}>
+                  Turning a recruiting setback into inspiration for a technical project.
+                </figcaption>
+              </figure>
 
               <p>
                 I plan to develop an interactive application that allows users
