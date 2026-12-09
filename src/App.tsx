@@ -193,23 +193,39 @@ function App() {
             <div className="next-card">
               <span className="next-status">Planned</span>
 
-              <h3>Marvel-Inspired Recruiting Analytics</h3>
+              <h3>Marvel Career Tier Scanner</h3>
 
               <p>
-                I am planning to develop an interactive application that helps
-                students explore career opportunities and better understand
-                different stages of the recruiting process. The application
-                will use image recognition, publicly available company data,
-                and a custom analytical framework to organize recruiting
-                information and present meaningful insights.
+                This project was inspired by my experience with a challenging
+                TikTok software engineering online assessment. It sparked an
+                idea for using data and technology to help students better
+                understand different technical recruiting experiences.
+              </p>
+
+              <img
+                src="/images/tiktok-oa.png"
+                alt="TikTok online assessment that inspired this project"
+                style={{
+                  width: "100%",
+                  maxWidth: "650px",
+                  borderRadius: "12px",
+                  margin: "20px auto",
+                  display: "block"
+                }}
+              />
+
+              <p>
+                I plan to develop an interactive application that allows users
+                to upload screenshots of recruiting experiences and receive a
+                Marvel-inspired tier classification using image recognition,
+                publicly available company data, and a custom scoring framework.
               </p>
 
               <p>
-                The project will feature a Marvel-inspired visual experience
-                to make complex information more engaging and accessible.
-                My goal is to combine data analytics, image processing,
-                API integration, and full-stack development while building
-                a practical tool for career exploration and interview preparation.
+                My goal is to combine data analytics, image processing, API
+                integration, and full-stack development to build an engaging
+                tool for career exploration and interview preparation.
+                Development will begin after finals week in December 2026.
               </p>
 
               <p className="next-stack">
