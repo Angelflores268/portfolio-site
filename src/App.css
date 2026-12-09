@@ -187,13 +187,13 @@ section h2 {
 /* Hero */
 
 #home {
-  min-height: 72vh;
+  min-height: 60vh;
 
   display: flex;
   align-items: center;
 
   padding-top: 55px;
-  padding-bottom: 55px;
+  padding-bottom: 40px;
 
   border-bottom: none;
 }
@@ -380,7 +380,7 @@ section h2 {
 /* About */
 
 #about {
-  padding-top: 58px;
+  padding-top: 40px;
   padding-bottom: 68px;
 }
 
@@ -801,7 +801,7 @@ article > p {
     min-height: auto;
 
     padding-top: 70px;
-    padding-bottom: 70px;
+    padding-bottom: 50px;
   }
 
   .hero-content {
