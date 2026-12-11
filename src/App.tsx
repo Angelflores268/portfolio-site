@@ -193,49 +193,28 @@ function App() {
             <div className="next-card">
               <span className="next-status">Planned</span>
 
-              <h3>Marvel Career Tier Scanner</h3>
+              <h3>AI Interview Difficulty Analyzer</h3>
 
               <p>
-                This project was inspired by my experience with a challenging
-                TikTok software engineering online assessment. It sparked an
-                idea for using data and technology to help students better
-                understand different technical recruiting experiences.
-              </p>
-
-              <figure style={{ margin: "20px auto", maxWidth: "500px" }}>
-                <img
-                  src="/images/tiktok-oa.png"
-                  alt="TikTok recruiting decision email that inspired this project"
-                  style={{
-                    width: "100%",
-                    height: "auto",
-                    borderRadius: "12px",
-                    display: "block"
-                  }}
-                />
-                <figcaption style={{
-                  marginTop: "10px",
-                  textAlign: "center",
-                  fontSize: "0.875rem",
-                  fontStyle: "italic",
-                  opacity: 0.8
-                }}>
-                  Turning a technical assessment experience into inspiration for a new software project.
-                </figcaption>
-              </figure>
-
-              <p>
-                I plan to develop an interactive application that allows users
-                to upload screenshots of recruiting experiences and receive a
-                Marvel-inspired tier classification using image recognition,
-                publicly available company data, and a custom scoring framework.
+                Inspired by my experience with technical assessments, this
+                planned AI-powered application will analyze job postings to
+                estimate interview difficulty, identify relevant technical
+                skills, and generate personalized preparation recommendations.
               </p>
 
               <p>
-                My goal is to combine data analytics, image processing, API
-                integration, and full-stack development to build an engaging
-                tool for career exploration and interview preparation.
-                Development will begin after finals week in December 2026.
+                Users will be able to upload job posting screenshots or enter
+                job descriptions. A Marvel-inspired difficulty classification
+                system will make interview preparation more engaging, with
+                estimates based on role requirements and available interview
+                information rather than employer prestige.
+              </p>
+
+              <p>
+                My goal is to combine data analytics, image processing, natural
+                language processing, API integration, and full-stack development
+                to build a practical tool for career preparation. Development
+                will begin after finals week in December 2026.
               </p>
 
               <p className="next-stack">
