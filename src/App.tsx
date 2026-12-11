@@ -220,7 +220,7 @@ function App() {
                   fontStyle: "italic",
                   opacity: 0.8
                 }}>
-                  Turning a recruiting setback into inspiration for a technical project.
+                  Turning a technical assessment experience into inspiration for a new software project.
                 </figcaption>
               </figure>
 
