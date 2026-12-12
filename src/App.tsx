@@ -197,24 +197,24 @@ function App() {
 
               <p>
                 Inspired by my experience with technical assessments, this
-                planned AI-powered application will analyze job postings to
-                estimate interview difficulty, identify relevant technical
-                skills, and generate personalized preparation recommendations.
+                planned AI-powered application will analyze job postings and
+                estimate recruiting difficulty based on technical requirements,
+                assessment complexity, and available interview information.
               </p>
 
               <p>
                 Users will be able to upload job posting screenshots or enter
-                job descriptions. A Marvel-inspired difficulty classification
-                system will make interview preparation more engaging, with
-                estimates based on role requirements and available interview
-                information rather than employer prestige.
+                job descriptions and receive a Marvel-inspired difficulty
+                classification, along with personalized preparation
+                recommendations covering LeetCode problems, data structures
+                and algorithms, system design, and role-specific technical skills.
               </p>
 
               <p>
                 My goal is to combine data analytics, image processing, natural
                 language processing, API integration, and full-stack development
-                to build a practical tool for career preparation. Development
-                will begin after finals week in December 2026.
+                to build an interactive technical interview preparation tool.
+                Development will begin after finals week in December 2026.
               </p>
 
               <p className="next-stack">
