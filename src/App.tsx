@@ -67,10 +67,32 @@ function App() {
           <h2>About Me</h2>
 
           <p>
-            I'm a Computer Science student at the University of Dayton with
-            experience working on software engineering, data analytics, and
-            web security projects. I enjoy learning how different technologies
-            work together and using them to solve real problems.
+            I'm a first-generation college student pursuing a Bachelor's degree
+            in Computer Science at the University of Dayton. I'm interested in
+            software engineering, data analytics, and emerging technologies,
+            and I enjoy building projects that solve real-world problems.
+          </p>
+
+          <p>
+            As a first-generation student, I value continuous improvement,
+            perseverance, and lifelong learning. I'm always looking for
+            opportunities to challenge myself, expand my knowledge, and grow
+            both personally and professionally.
+          </p>
+
+          <p>
+            Beyond academics, I'm involved in the Society of Hispanic
+            Professional Engineers (SHPE) and work as a Desk Assistant within
+            Housing and Residence Life at the University of Dayton. These
+            experiences have allowed me to connect with others and strengthen my
+            communication, teamwork, and interpersonal skills.
+          </p>
+
+          <p>
+            Outside of technology, I enjoy playing basketball, working out,
+            watching Marvel movies, and spending time with friends and family.
+            I'm always open to new experiences, meeting new people, and
+            exploring different perspectives.
           </p>
         </section>
 
