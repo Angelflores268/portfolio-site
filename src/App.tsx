@@ -77,11 +77,7 @@ function App() {
             As a first-generation student, I value continuous improvement,
             perseverance, and lifelong learning. I'm always looking for
             opportunities to challenge myself, expand my knowledge, and grow
-            both personally and professionally.
-          </p>
-
-          <p>
-            Beyond academics, I'm involved in the Society of Hispanic
+            both personally and professionally. Beyond academics, I'm involved in the Society of Hispanic
             Professional Engineers (SHPE) and work as a Desk Assistant within
             Housing and Residence Life at the University of Dayton. These
             experiences have allowed me to connect with others and strengthen my
