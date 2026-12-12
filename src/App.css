@@ -395,6 +395,10 @@ section h2 {
   color: var(--muted);
 }
 
+#about p + p {
+  margin-top: 1.25rem;
+}
+
 
 /* Projects */
 
